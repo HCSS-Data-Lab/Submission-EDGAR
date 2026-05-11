@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use the EDGAR dataset, please cite the accompanying paper."
+title: "EDGAR: Event Data for Geopolitical Analysis and Research"
+abstract: >-
+  EDGAR is a dataset of geopolitical events automatically extracted from
+  English-language newswire articles using large language models. It
+  implements PLOVER's 16-type event ontology and extends its
+  Actor-Recipient schema with a Third Party role to capture multilateral
+  interactions. This release covers the period 2024-02-01 to 2024-06-30
+  and provides both a deduplicated and a non-deduplicated variant.
+type: dataset
+authors:
+  - family-names: "Dell'Orto"
+    given-names: Alessandro
+  - family-names: Kommandeur
+    given-names: Jesse
+keywords:
+  - event extraction
+  - geopolitical event data
+  - PLOVER
+  - large language models
+  - international relations
+license: CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "EDGAR: A New Geopolitical Event Methodology and Dataset using Large Language Models"
+  authors:
+    - family-names: "Dell'Orto"
+      given-names: Alessandro
+    - family-names: Kommandeur
+      given-names: Jesse

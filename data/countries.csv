@@ -1,0 +1,230 @@
+id,name,type
+1,Afghanistan,country
+2,Albania,country
+3,Algeria,country
+5,Angola,country
+6,Antigua and Barbuda,country
+7,Argentina,country
+8,Armenia,country
+9,Australia,country
+10,Austria,country
+11,Azerbaijan,country
+12,Bahamas,country
+13,Bahrain,country
+14,Bangladesh,country
+15,Barbados,country
+16,Belarus,country
+17,Belgium,country
+18,Belize,country
+19,Benin,country
+20,Bhutan,country
+21,Bolivia,country
+22,Bosnia,country
+23,Botswana,country
+24,Brazil,country
+25,Brunei,country
+26,Bulgaria,country
+27,Burkina Faso,country
+28,Burundi,country
+30,Cambodia,country
+31,Cameroon,country
+32,Canada,country
+33,Central African Republic,country
+34,Chad,country
+35,Chile,country
+36,China,country
+37,Colombia,country
+39,Congo Brazzaville,country
+40,Costa Rica,country
+41,Cote D Ivoire,country
+42,Croatia,country
+43,Cuba,country
+44,Cyprus,country
+45,Czechia,country
+46,North Korea,country
+47,Democratic Republic of Congo,country
+48,Denmark,country
+49,Djibouti,country
+50,Dominica,country
+51,Dominican Republic,country
+52,Ecuador,country
+53,Egypt,country
+54,El Salvador,country
+55,Equatorial Guinea,country
+56,Eritrea,country
+57,Estonia,country
+59,Ethiopia,country
+60,Fiji,country
+61,Finland,country
+62,France,country
+64,Gambia,country
+65,Georgia,country
+66,Germany,country
+67,Ghana,country
+68,Greece,country
+70,Guatemala,country
+71,Guinea,country
+72,Guinea Bissau,country
+73,Guyana,country
+74,Haiti,country
+75,Honduras,country
+76,Hungary,country
+77,Iceland,country
+78,India,country
+79,Indonesia,country
+80,Iran,country
+81,Iraq,country
+82,Ireland,country
+83,Israel,country
+84,Italy,country
+85,Jamaica,country
+86,Japan,country
+87,Jordan,country
+88,Kazakhstan,country
+89,Kenya,country
+90,Kiribati,country
+91,Kuwait,country
+92,Kyrgyzstan,country
+93,Laos,country
+94,Latvia,country
+95,Lebanon,country
+97,Liberia,country
+98,Libya,country
+99,Liechtenstein,country
+100,Lithuania,country
+101,Luxembourg,country
+102,Madagascar,country
+103,Malawi,country
+104,Malaysia,country
+105,Maldives,country
+106,Mali,country
+107,Malta,country
+108,Marshall Islands,country
+109,Mauritania,country
+110,Mauritius,country
+111,Mexico,country
+112,Micronesia,country
+113,Monaco,country
+114,Mongolia,country
+115,Montenegro,country
+116,Morocco,country
+117,Mozambique,country
+118,Myanmar,country
+119,Namibia,country
+120,Nauru,country
+121,Nepal,country
+122,Netherlands,country
+123,New Zealand,country
+124,Nicaragua,country
+125,Niger,country
+126,Nigeria,country
+127,North Macedonia,country
+128,Norway,country
+129,Oman,country
+130,Pakistan,country
+132,Panama,country
+133,Papua New Guinea,country
+134,Paraguay,country
+135,Peru,country
+136,Philippines,country
+137,Poland,country
+138,Portugal,country
+139,Qatar,country
+140,South Korea,country
+141,Moldova,country
+142,Romania,country
+143,Russia,country
+144,Rwanda,country
+146,Saint Lucia,country
+148,Samoa,country
+149,San Marino,country
+150,Sao Tome and Principe,country
+151,Saudi Arabia,country
+152,Senegal,country
+153,Serbia,country
+154,Seychelles,country
+155,Sierra Leone,country
+156,Singapore,country
+157,Slovakia,country
+158,Slovenia,country
+159,Solomon Islands,country
+160,Somalia,country
+161,South Africa,country
+162,South Sudan,country
+163,Spain,country
+164,Sri Lanka,country
+165,Sudan,country
+166,Suriname,country
+167,Sweden,country
+168,Switzerland,country
+169,Syria,country
+170,Tajikistan,country
+171,Thailand,country
+172,Timor Leste,country
+173,Togo,country
+174,Tonga,country
+175,Trinidad and Tobago,country
+176,Tunisia,country
+177,Türkiye,country
+178,Turkmenistan,country
+179,Tuvalu,country
+180,Uganda,country
+181,Ukraine,country
+182,United Arab Emirates,country
+183,United Kingdom,country
+184,Tanzania,country
+185,United States,country
+186,Uruguay,country
+187,Uzbekistan,country
+188,Vanuatu,country
+189,Venezuela,country
+190,Vietnam,country
+191,Yemen,country
+192,Zambia,country
+193,Zimbabwe,country
+194,Vatican City,country
+195,State of Palestine,country
+197,Bermuda,country
+201,Hong Kong,country
+203,Jersey,country
+204,Kosovo,country
+205,Macau,country
+206,Puerto Rico,country
+207,Taiwan,country
+210,Greenland,country
+220,Aruba,country
+221,New Caledonia,country
+io_1,United Nations,organization
+io_2,European Union,organization
+io_3,North Atlantic Treaty Organization,organization
+io_4,World Economic Forum,organization
+io_5,African Union,organization
+io_6,Association of Southeast Asian Nations,organization
+io_7,Brics,organization
+io_8,Non Aligned Movement,organization
+io_9,International Criminal Court,organization
+io_10,Shanghai Cooperation Organisation,organization
+io_13,Group of Seven,organization
+io_14,Group of Twenty,organization
+io_16,Organisation for Economic Co-operation and Development,organization
+io_17,Organization of the Petroleum Exporting Countries,organization
+io_18,International Monetary Fund,organization
+io_19,World Trade Organization,organization
+io_20,League of Arab States,organization
+io_21,Gulf Cooperation Council,organization
+io_22,Organization of Islamic Cooperation,organization
+io_23,Organization for Security and Co-operation in Europe,organization
+io_24,Commonwealth of Independent States,organization
+io_25,Asia Pacific Economic Cooperation,organization
+io_26,Intergovernmental Authority on Development,organization
+io_29,Mercosur,organization
+io_36,International Air Transport Association,organization
+io_38,International Olympic Committee,organization
+io_40,FIFA,organization
+io_41,Islamic State,organization
+io_43,Council of Europe,organization
+io_44,East African Community,organization
+io_45,Eurasian Economic Union,organization
+io_48,Regional Comprehensive Economic Partnership,organization
+io_49,European Free Trade Association,organization
+io_51,Economic Community of West African States,organization
