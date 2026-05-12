@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use the EDGAR dataset, please cite the accompanying paper."
-title: "EDGAR: Event Data for Geopolitical Analysis and Research"
+message: "If you use the GENOME dataset, please cite the accompanying paper."
+title: "GENOME: Geopolitical Event News Observatory, Mapping, and Extraction"
 abstract: >-
-  EDGAR is a dataset of geopolitical events automatically extracted from
+  GENOME is a dataset of geopolitical events automatically extracted from
   English-language newswire articles using large language models. It
   implements PLOVER's 16-type event ontology and extends its
   Actor-Recipient schema with a Third Party role to capture multilateral
@@ -23,7 +23,7 @@ keywords:
 license: CC-BY-4.0
 preferred-citation:
   type: generic
-  title: "EDGAR: A New Geopolitical Event Methodology and Dataset using Large Language Models"
+  title: "GENOME: A New Geopolitical Event Methodology and Dataset using Large Language Models"
   authors:
     - family-names: "Dell'Orto"
       given-names: Alessandro

@@ -1,4 +1,4 @@
-EDGAR: Event Data for Geopolitical Analysis and Research
+GENOME: Geopolitical Event News Observatory, Mapping, and Extraction
 Copyright (c) The Hague Centre for Strategic Studies 2026
 Alessandro Dell'Orto and Jesse Kommandeur
 
@@ -22,7 +22,7 @@ anything the license permits.
 
 Suggested attribution:
 
-  Dell'Orto, A. and Kommandeur, J. EDGAR: A New Geopolitical Event
+  Dell'Orto, A. and Kommandeur, J. GENOME: A New Geopolitical Event
   Methodology and Dataset using Large Language Models. Licensed under
   CC BY 4.0.
 
@@ -32,7 +32,7 @@ The full legal code of the CC BY 4.0 license is available at:
 
 Notices:
 
-  - The EDGAR dataset is derived from articles obtained from a single
+  - The GENOME dataset is derived from articles obtained from a single
     commercial English-language newswire provider whose terms of use
     prohibit redistribution of the raw article text. Only the
     extracted structured event records, MD5 hashes of source

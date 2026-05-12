@@ -1,6 +1,6 @@
 # POLECAT data (not redistributed)
 
-The comparison scripts in this release compare EDGAR against POLECAT. POLECAT is **not** redistributed in this repository — you must download it directly from Harvard Dataverse.
+The comparison scripts in this release compare GENOME against POLECAT. POLECAT is **not** redistributed in this repository — you must download it directly from Harvard Dataverse.
 
 ## Source
 
@@ -38,7 +38,7 @@ The scripts only read the following columns. If your copy uses different names, 
 
 ## Coverage window
 
-The paper compares POLECAT to EDGAR over **2024-02-01 – 2024-06-29** (150 days). The annual 2024 extract covers this window plus the rest of 2024. The scripts filter to the comparison window automatically.
+The paper compares POLECAT to GENOME over **2024-02-01 – 2024-06-29** (150 days). The annual 2024 extract covers this window plus the rest of 2024. The scripts filter to the comparison window automatically.
 
 ## License note
 
